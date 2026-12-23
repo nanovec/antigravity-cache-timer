@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>AntigravityCacheTimer</AssemblyName>
+    <RootNamespace>AntigravityCacheTimer</RootNamespace>
+    <Version>0.1.0</Version>
+    <ApplicationIcon>Assets\nanovec.ico</ApplicationIcon>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\nanovec.png" />
+    <Resource Include="Assets\nanovec.ico" />
+  </ItemGroup>
+
+</Project>

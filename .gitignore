@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+release/
+publish/
+config.json
+*.user
+.vs/
+.DS_Store
+Thumbs.db
